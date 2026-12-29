@@ -6,10 +6,11 @@ This repository is linked with the LeetData Platform to keep track of Data-Engin
 
 Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering practice platform, synced automatically by LeetData Sync.
 
-**12 problems solved** · Easy 12 · Medium 0 · Hard 0
+**13 problems solved** · Easy 13 · Medium 0 · Hard 0
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
+| [Date Extraction](easy/date-extraction) | Easy | [SQL](easy/date-extraction/solution.sql) | 2026-12-29 |
 | [Null Handling Basics](easy/null-handling-basics) | Easy | [SQL](easy/null-handling-basics/solution.sql) | 2026-12-28 |
 | [Simple Select](easy/simple-select) | Easy | [SQL](easy/simple-select/solution.sql) | 2026-12-28 |
 | [Distinct Cities](easy/distinct-cities) | Easy | [SQL](easy/distinct-cities/solution.sql) | 2026-12-28 |
