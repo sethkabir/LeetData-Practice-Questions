@@ -6,10 +6,11 @@ This repository is linked with the LeetData Platform to keep track of Data-Engin
 
 Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering practice platform, synced automatically by LeetData Sync.
 
-**14 problems solved** · Easy 14 · Medium 0 · Hard 0
+**15 problems solved** · Easy 15 · Medium 0 · Hard 0
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
+| [Department Salary Analysis](easy/department-salary-analysis) | Easy | [SQL](easy/department-salary-analysis/solution.sql) | 2027-01-01 |
 | [Revenue by Month](easy/revenue-by-month) | Easy | [SQL](easy/revenue-by-month/solution.sql) | 2026-12-31 |
 | [Date Extraction](easy/date-extraction) | Easy | [SQL](easy/date-extraction/solution.sql) | 2026-12-29 |
 | [Null Handling Basics](easy/null-handling-basics) | Easy | [SQL](easy/null-handling-basics/solution.sql) | 2026-12-28 |
