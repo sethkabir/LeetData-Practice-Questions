@@ -10,7 +10,7 @@ Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
-| [Extract Email Domain](easy/extract-email-domain) | Easy | [SQL](easy/extract-email-domain/solution.sql) | 2027-01-02 |
+|⭐️ [Extract Email Domain](easy/extract-email-domain) | Easy | [SQL](easy/extract-email-domain/solution.sql) | 2027-01-02 |
 | [Events per Active User](easy/events-per-active-user) | Easy | [SQL](easy/events-per-active-user/solution.sql) | 2027-01-02 |
 | [Min and Max Prices](easy/min-max-prices) | Easy | [SQL](easy/min-max-prices/solution.sql) | 2027-01-02 |
 | [Department Salary Analysis](easy/department-salary-analysis) | Easy | [SQL](easy/department-salary-analysis/solution.sql) | 2027-01-01 |
