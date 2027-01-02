@@ -9,7 +9,7 @@ SELECT
   DATE_TRUNC('day', event_time) AS day,
   count(Distinct user_id) AS active_users,
   count(*) AS total_events,
-  count(*) / count(Distinct user_id)  AS events_per_user
+  round(count(*) / count(Distinct user_id), 2) AS events_per_user
 FROM events
 GROUP BY DATE_TRUNC('day', event_time)
 ORDER BY day;
