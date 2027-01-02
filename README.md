@@ -6,10 +6,11 @@ This repository is linked with the LeetData Platform to keep track of Data-Engin
 
 Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering practice platform, synced automatically by LeetData Sync.
 
-**21 problems solved** · Easy 21 · Medium 0 · Hard 0
+**22 problems solved** · Easy 22 · Medium 0 · Hard 0
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
+| [Coalesce Fallback Chain](easy/coalesce-fallback-chain) | Easy | [SQL](easy/coalesce-fallback-chain/solution.sql) | 2027-01-02 |
 | [Null-Safe Aggregation](easy/null-safe-aggregation) | Easy | [SQL](easy/null-safe-aggregation/solution.sql) | 2027-01-02 |
 | [Status Count Pivot](easy/status-count-pivot) | Easy | [SQL](easy/status-count-pivot/solution.sql) | 2027-01-02 |
 | [Sum by Region](easy/sum-by-region) | Easy | [SQL](easy/sum-by-region/solution.sql) | 2027-01-02 |
