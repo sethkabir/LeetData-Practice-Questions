@@ -7,7 +7,7 @@
 
 SELECT
   product_id,
-  avg(rating) AS avg_rating,
+  round(avg(rating),2) AS avg_rating,
   count(rating) AS rated_count,
   count(*) - count(rating) AS missing_count
 FROM reviews
