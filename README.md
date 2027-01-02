@@ -6,10 +6,11 @@ This repository is linked with the LeetData Platform to keep track of Data-Engin
 
 Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering practice platform, synced automatically by LeetData Sync.
 
-**22 problems solved** · Easy 22 · Medium 0 · Hard 0
+**23 problems solved** · Easy 23 · Medium 0 · Hard 0
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
+| [Clamp Percent Scores](easy/clamp-percent-scores) | Easy | [SQL](easy/clamp-percent-scores/solution.sql) | 2027-01-02 |
 | [Coalesce Fallback Chain](easy/coalesce-fallback-chain) | Easy | [SQL](easy/coalesce-fallback-chain/solution.sql) | 2027-01-02 |
 | [Null-Safe Aggregation](easy/null-safe-aggregation) | Easy | [SQL](easy/null-safe-aggregation/solution.sql) | 2027-01-02 |
 | [Status Count Pivot](easy/status-count-pivot) | Easy | [SQL](easy/status-count-pivot/solution.sql) | 2027-01-02 |
